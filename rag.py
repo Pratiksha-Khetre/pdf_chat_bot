@@ -7,7 +7,7 @@ import os
 
 load_dotenv()
 
-embedding_model = SentenceTransformer("all-MiniLM-L6-v2")
+embedding_model = SentenceTransformer("paraphrase-MiniLM-L3-v2")
 
 # creates local database
 client = chromadb.client(path="./chroma_db")
