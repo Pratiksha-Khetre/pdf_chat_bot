@@ -10,7 +10,7 @@ load_dotenv()
 embedding_model = SentenceTransformer("all-MiniLM-L6-v2")
 
 # creates local database
-client = chromadb.PersistentClient(path="./chroma_db")
+client = chromadb.client(path="./chroma_db")
 
 # creates tables like in sql
 collection = client.get_or_create_collection(name="Pdf_chatbot")
