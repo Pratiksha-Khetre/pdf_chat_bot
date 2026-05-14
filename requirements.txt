@@ -1,0 +1,9 @@
+pypdf
+uvicorn
+fastapi
+sentence-transformers
+python-dotenv
+google-generativeai
+chromadb
+torch
+transformers
